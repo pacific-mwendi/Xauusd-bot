@@ -1,0 +1,2 @@
+# Xauusd-bot
+King gold
